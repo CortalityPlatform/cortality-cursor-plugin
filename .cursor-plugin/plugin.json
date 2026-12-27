@@ -1,0 +1,12 @@
+{
+  "name": "cortality",
+  "displayName": "Cortality",
+  "version": "1.0.0",
+  "description": "Ask about your website's conversion findings, the fixes Cortality proposed, and their measured results.",
+  "author": { "name": "Cortality, Inc.", "email": "team@cortality.com", "url": "https://www.cortality.com/" },
+  "homepage": "https://www.cortality.com/mcp/",
+  "repository": "https://github.com/CortalityPlatform/cortality-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["conversion", "analytics", "cro", "website", "mcp"]
+}

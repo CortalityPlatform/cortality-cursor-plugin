@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "cortality": {
+      "url": "https://api.cortality.com/v1/mcp"
+    }
+  }
+}
